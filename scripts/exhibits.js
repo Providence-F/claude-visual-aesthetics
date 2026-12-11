@@ -40,17 +40,17 @@
       </div>
       <div class="grid-3">
         <div class="pure-tile">
-          <img src="media/stacks/opus55_arc_stack.jpg" alt="Opus 5.5 Arc Stack" data-zoom="media/stacks/opus55_arc_stack.jpg" data-caption="${en ? "Opus 5.5 — 45-frame edge-density stack revealing the central horizon arc" : "Opus 5.5 前段 45 帧边缘密度叠加：灼烧出中部上凸地平弧线"}" />
+          <img src="media/stacks/opus55_arc_stack.webp" alt="Opus 5.5 Arc Stack" data-zoom="media/stacks/opus55_arc_stack.webp" data-caption="${en ? "Opus 5.5 — 45-frame edge-density stack revealing the central horizon arc" : "Opus 5.5 前段 45 帧边缘密度叠加：灼烧出中部上凸地平弧线"}" />
           <div class="pure-tile-cap">${en ? "Central Horizon Arc · Opus 5.5" : "中部地平弧线 · Opus 5.5"}</div>
           <div class="pure-tile-meta">${en ? "Edge-density stack · median peak y = 49.5%" : "边缘密度叠影 · 峰位中位 y = 49.5%"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/stacks/fable5_five_stack.jpg" alt="Fable 5 Central Glyph Stack" data-zoom="media/stacks/fable5_five_stack.jpg" data-caption="${en ? "Fable 5 — 52-frame foreground variance stack revealing the central numeral 5" : "Fable 5 中段 52 帧前景差异叠加：浮现正中巨型数字 5"}" />
+          <img src="media/stacks/fable5_five_stack.webp" alt="Fable 5 Central Glyph Stack" data-zoom="media/stacks/fable5_five_stack.webp" data-caption="${en ? "Fable 5 — 52-frame foreground variance stack revealing the central numeral 5" : "Fable 5 中段 52 帧前景差异叠加：浮现正中巨型数字 5"}" />
           <div class="pure-tile-cap">${en ? "Central Figure-Ground Glyph · Fable 5" : "中央字形正负形 · Fable 5"}</div>
           <div class="pure-tile-meta">${en ? "Variance stack · 50 consecutive material swaps" : "前景差异叠影 · 50 镜连续换衣"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/stacks/fable51_oculus_stack.jpg" alt="Fable 5.1 Optical Oculus Stack" data-zoom="media/stacks/fable51_oculus_stack.jpg" data-caption="${en ? "Fable 5.1 — 50-frame mean stack locking the circular optical oculus" : "Fable 5.1 目镜段 50 帧均值叠加：外框锁死，圆孔内跨越微观与月球"}" />
+          <img src="media/stacks/fable51_oculus_stack.webp" alt="Fable 5.1 Optical Oculus Stack" data-zoom="media/stacks/fable51_oculus_stack.webp" data-caption="${en ? "Fable 5.1 — 50-frame mean stack locking the circular optical oculus" : "Fable 5.1 目镜段 50 帧均值叠加：外框锁死，圆孔内跨越微观与月球"}" />
           <div class="pure-tile-cap">${en ? "Circular Optical Oculus · Fable 5.1" : "圆形光学目镜 · Fable 5.1"}</div>
           <div class="pure-tile-meta">${en ? "Mean stack · 67 cross-scale cuts" : "时间均值叠影 · 67 次跨尺度切换"}</div>
         </div>
@@ -111,17 +111,17 @@
       </svg>
       <div class="grid-3">
         <div class="pure-tile">
-          <img src="media/frames/fable52_lone_walker.jpg" alt="Lone walker on blue arc" data-zoom="media/frames/fable52_lone_walker.jpg" data-caption="${en ? "Fable 5.2 — lone traveler stepping left-to-right along the blue horizon" : "Fable 5.2 · 蓝色球面弧线上自左向右迈步的孤身行者"}" />
+          <img src="media/frames/fable52_lone_walker.webp" alt="Lone walker on blue arc" data-zoom="media/frames/fable52_lone_walker.webp" data-caption="${en ? "Fable 5.2 — lone traveler stepping left-to-right along the blue horizon" : "Fable 5.2 · 蓝色球面弧线上自左向右迈步的孤身行者"}" />
           <div class="pure-tile-cap">${en ? "Lone Traveler on Blue Horizon" : "蓝色球面孤身行者"}</div>
           <div class="pure-tile-meta">${en ? "Left-to-right stride →" : "自左向右跋涉 →"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/fable52_dune_pair.jpg" alt="Desert dune walkers" data-zoom="media/frames/fable52_dune_pair.jpg" data-caption="${en ? "Fable 5.2 — two figures walking rightward across a sunlit dune ridge" : "Fable 5.2 · 沙丘脊线上并肩向右行进的双人剪影"}" />
+          <img src="media/frames/fable52_dune_pair.webp" alt="Desert dune walkers" data-zoom="media/frames/fable52_dune_pair.webp" data-caption="${en ? "Fable 5.2 — two figures walking rightward across a sunlit dune ridge" : "Fable 5.2 · 沙丘脊线上并肩向右行进的双人剪影"}" />
           <div class="pure-tile-cap">${en ? "Two Figures on Dune Ridge" : "沙丘脊线双人剪影"}</div>
           <div class="pure-tile-meta">${en ? "Matching arc slope →" : "同一弧线斜率延续 →"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/fable52_inchworm.jpg" alt="Green inchworm on branch" data-zoom="media/frames/fable52_inchworm.jpg" data-caption="${en ? "Fable 5.2 — green inchworm measuring forward rightward across an arched branch" : "Fable 5.2 · 枝干弧面上弓身向右量地的绿色尺蠖"}" />
+          <img src="media/frames/fable52_inchworm.webp" alt="Green inchworm on branch" data-zoom="media/frames/fable52_inchworm.webp" data-caption="${en ? "Fable 5.2 — green inchworm measuring forward rightward across an arched branch" : "Fable 5.2 · 枝干弧面上弓身向右量地的绿色尺蠖"}" />
           <div class="pure-tile-cap">${en ? "Green Inchworm on Arched Branch" : "枝干弧面绿色尺蠖"}</div>
           <div class="pure-tile-meta">${en ? "Micro-scale parallel vector →" : "微观尺度的同向行进 →"}</div>
         </div>
@@ -138,22 +138,22 @@
       </div>
       <div class="grid-4">
         <div class="pure-tile">
-          <img src="media/frames/opus55_papaya.jpg" alt="Papaya on cyan" data-zoom="media/frames/opus55_papaya.jpg" data-caption="${en ? "Opus 5.5 — sliced orange papaya against vivid cyan (0.24s)" : "Opus 5.5 · 亮青色背景切开橙红木瓜（停留 0.24s）"}" />
+          <img src="media/frames/opus55_papaya.webp" alt="Papaya on cyan" data-zoom="media/frames/opus55_papaya.webp" data-caption="${en ? "Opus 5.5 — sliced orange papaya against vivid cyan (0.24s)" : "Opus 5.5 · 亮青色背景切开橙红木瓜（停留 0.24s）"}" />
           <div class="pure-tile-cap">${en ? "Cyan & Orange Papaya" : "亮青与橙红木瓜"}</div>
           <div class="pure-tile-meta">${en ? "0.24s · high-chroma clash" : "0.24s · 亮区高纯撞色"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/opus55_interference.jpg" alt="Optical interference" data-zoom="media/frames/opus55_interference.jpg" data-caption="${en ? "Opus 5.5 — yellow-violet optical interference fringes (0.32s)" : "Opus 5.5 · 黄紫光干涉条纹（停留 0.32s）"}" />
+          <img src="media/frames/opus55_interference.webp" alt="Optical interference" data-zoom="media/frames/opus55_interference.webp" data-caption="${en ? "Opus 5.5 — yellow-violet optical interference fringes (0.32s)" : "Opus 5.5 · 黄紫光干涉条纹（停留 0.32s）"}" />
           <div class="pure-tile-cap">${en ? "Optical Interference" : "黄紫光干涉条纹"}</div>
           <div class="pure-tile-meta">${en ? "0.32s · peak C* 62.6" : "0.32s · C* 冲顶 62.6"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/opus55_agate.jpg" alt="Violet agate slice" data-zoom="media/frames/opus55_agate.jpg" data-caption="${en ? "Opus 5.5 — deep magenta-violet agate mineral cross-section (0.28s)" : "Opus 5.5 · 品紫玛瑙切片（停留 0.28s）"}" />
+          <img src="media/frames/opus55_agate.webp" alt="Violet agate slice" data-zoom="media/frames/opus55_agate.webp" data-caption="${en ? "Opus 5.5 — deep magenta-violet agate mineral cross-section (0.28s)" : "Opus 5.5 · 品紫玛瑙切片（停留 0.28s）"}" />
           <div class="pure-tile-cap">${en ? "Violet Agate Slice" : "品紫玛瑙切片"}</div>
           <div class="pure-tile-meta">${en ? "0.28s · mineral accent" : "0.28s · 矿石紫点缀"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/opus55_matisse.jpg" alt="Matisse cutout" data-zoom="media/frames/opus55_matisse.jpg" data-caption="${en ? "Opus 5.5 — Matisse-inspired bold paper cutout collage (0.24s)" : "Opus 5.5 · 马蒂斯式彩色剪纸拼贴（停留 0.24s）"}" />
+          <img src="media/frames/opus55_matisse.webp" alt="Matisse cutout" data-zoom="media/frames/opus55_matisse.webp" data-caption="${en ? "Opus 5.5 — Matisse-inspired bold paper cutout collage (0.24s)" : "Opus 5.5 · 马蒂斯式彩色剪纸拼贴（停留 0.24s）"}" />
           <div class="pure-tile-cap">${en ? "Matisse Paper Cutout" : "彩色剪纸拼贴"}</div>
           <div class="pure-tile-meta">${en ? "0.24s · primary triad" : "0.24s · 红蓝黄正面对撞"}</div>
         </div>
@@ -177,7 +177,7 @@
                 <span class="barcode-stats">${en ? `Lit C* ${f.chroma} · Near-black ${f.near_black}` : `亮区彩度 ${f.chroma} · 近黑占比 ${f.near_black}`}</span>
               </div>
               <div class="barcode-strip-wrap">
-                <img src="media/barcodes/${f.key}_barcode.png" alt="${f.name} barcode" />
+                <img src="media/barcodes/${f.key}_barcode.webp" alt="${f.name} barcode" />
                 <svg class="barcode-luma-svg" viewBox="0 0 1000 54" preserveAspectRatio="none">
                   <polyline fill="none" stroke="rgba(250,249,245,0.88)" stroke-width="1.6" points="${pts}" />
                 </svg>
@@ -196,25 +196,25 @@
       </div>
       <div class="grid-4">
         <div class="pure-tile">
-          <img src="media/frames/opus55_papaya.jpg" alt="Papaya" data-zoom="media/frames/opus55_papaya.jpg" />
+          <img src="media/frames/opus55_papaya.webp" alt="Papaya" data-zoom="media/frames/opus55_papaya.webp" />
           <div class="prop-bar"><span style="width:55%;background:#269996"></span><span style="width:39%;background:#e3522b"></span><span style="width:6%;background:#e3b34c"></span></div>
           <div class="pure-tile-cap">${en ? "Pigment Clash · Opus 5.5" : "高纯撞色 · Opus 5.5"}</div>
           <div class="pure-tile-meta">${en ? "Cyan 55% · Orange 39%" : "亮青 55% · 橙红 39%"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/sonnet55_vu_meter.jpg" alt="VU Meter" data-zoom="media/frames/sonnet55_vu_meter.jpg" />
+          <img src="media/frames/sonnet55_vu_meter.webp" alt="VU Meter" data-zoom="media/frames/sonnet55_vu_meter.webp" />
           <div class="prop-bar"><span style="width:58%;background:#181412"></span><span style="width:28%;background:#b86c25"></span><span style="width:14%;background:#e09a43"></span></div>
           <div class="pure-tile-cap">${en ? "Darkroom Glow · Sonnet 5.5" : "暗室微光 · Sonnet 5.5"}</div>
           <div class="pure-tile-meta">${en ? "Charcoal 58% · Amber 42%" : "深黑 58% · 暖琥珀 42%"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/fable52_dune_pair.jpg" alt="Dune" data-zoom="media/frames/fable52_dune_pair.jpg" />
+          <img src="media/frames/fable52_dune_pair.webp" alt="Dune" data-zoom="media/frames/fable52_dune_pair.webp" />
           <div class="prop-bar"><span style="width:58%;background:#4a90c2"></span><span style="width:42%;background:#8c6848"></span></div>
           <div class="pure-tile-cap">${en ? "Natural Daylight · Fable 5.2" : "自然天光 · Fable 5.2"}</div>
           <div class="pure-tile-meta">${en ? "Sky 58% · Sand 42%" : "天蓝 58% · 暖褐 42%"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/fable5_butterfly_plate.jpg" alt="Butterfly Plate" data-zoom="media/frames/fable5_butterfly_plate.jpg" />
+          <img src="media/frames/fable5_butterfly_plate.webp" alt="Butterfly Plate" data-zoom="media/frames/fable5_butterfly_plate.webp" />
           <div class="prop-bar"><span style="width:52%;background:#e4ded0"></span><span style="width:39%;background:#48463e"></span><span style="width:9%;background:#c4513d"></span></div>
           <div class="pure-tile-cap">${en ? "Matte Cotton Paper · Fable 5" : "吸光棉纸 · Fable 5"}</div>
           <div class="pure-tile-meta">${en ? "Cotton 52% · Vermilion 9%" : "棉纸 52% · 朱红点神 9%"}</div>
@@ -291,32 +291,32 @@
       </div>
       <div class="grid-3">
         <div class="pure-tile">
-          <img src="media/macros/macro_letterpress.jpg" alt="Letterpress bleed" data-zoom="media/macros/macro_letterpress.jpg" data-caption="${en ? "1:1 Native Crop — graph paper lines bleeding through charcoal ink via Multiply blend" : "1:1 原像素：方格纸细线穿过黑墨字脚（Multiply 凸版透墨）"}" />
+          <img src="media/macros/macro_letterpress.webp" alt="Letterpress bleed" data-zoom="media/macros/macro_letterpress.webp" data-caption="${en ? "1:1 Native Crop — graph paper lines bleeding through charcoal ink via Multiply blend" : "1:1 原像素：方格纸细线穿过黑墨字脚（Multiply 凸版透墨）"}" />
           <div class="pure-tile-cap">${en ? "1. Letterpress Grid Bleed" : "1. 活字压印与网格透墨"}</div>
           <div class="pure-tile-meta">${en ? "Fable 5 (2K) · ink absorbed into graph paper" : "Fable 5 (2K) · 正片叠底让墨迹长进方格纸"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/macros/macro_linen.jpg" alt="Linen screenprint" data-zoom="media/macros/macro_linen.jpg" data-caption="${en ? "1:1 Native Crop — terracotta linen weave with softened white screenprint ink" : "1:1 原像素：陶土亚麻经纬起伏与丝网柔边白墨"}" />
+          <img src="media/macros/macro_linen.webp" alt="Linen screenprint" data-zoom="media/macros/macro_linen.webp" data-caption="${en ? "1:1 Native Crop — terracotta linen weave with softened white screenprint ink" : "1:1 原像素：陶土亚麻经纬起伏与丝网柔边白墨"}" />
           <div class="pure-tile-cap">${en ? "2. Linen Weave & Soft Edges" : "2. 织物肌理与丝网柔边"}</div>
           <div class="pure-tile-meta">${en ? "Fable 5 (2K) · screenprint ink settling into cloth" : "Fable 5 (2K) · 白墨吃进陶土亚麻纹理"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/macros/macro_optical_type.jpg" alt="Optical soft focus" data-zoom="media/macros/macro_optical_type.jpg" data-caption="${en ? "1:1 Native Crop — restrained optical-printer edge softening on 4K horizon text" : "1:1 原像素：4K 地平线字幕边缘的克制光学微柔焦"}" />
+          <img src="media/macros/macro_optical_type.webp" alt="Optical soft focus" data-zoom="media/macros/macro_optical_type.webp" data-caption="${en ? "1:1 Native Crop — restrained optical-printer edge softening on 4K horizon text" : "1:1 原像素：4K 地平线字幕边缘的克制光学微柔焦"}" />
           <div class="pure-tile-cap">${en ? "3. Optical Printer Micro-Softening" : "3. 光学印片微柔焦"}</div>
           <div class="pure-tile-meta">${en ? "Opus 5.5 (4K) · removes harsh vector aliasing" : "Opus 5.5 (4K) · 消除生硬矢量锯齿"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/macros/macro_papaya_grain.jpg" alt="Analog grain" data-zoom="media/macros/macro_papaya_grain.jpg" data-caption="${en ? "1:1 Native Crop — unified organic grain coat over vivid papaya & cyan" : "1:1 原像素：高饱和木瓜与亮青底上覆盖的均匀有机颗粒"}" />
+          <img src="media/macros/macro_papaya_grain.webp" alt="Analog grain" data-zoom="media/macros/macro_papaya_grain.webp" data-caption="${en ? "1:1 Native Crop — unified organic grain coat over vivid papaya & cyan" : "1:1 原像素：高饱和木瓜与亮青底上覆盖的均匀有机颗粒"}" />
           <div class="pure-tile-cap">${en ? "4. Unified Analog Grain Coat" : "4. 覆盖全画面的模拟颗粒"}</div>
           <div class="pure-tile-meta">${en ? "Opus 5.5 (4K) · strips digital oversharpening" : "Opus 5.5 (4K) · 抹去数码过度锐化白边"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/macros/macro_halation.jpg" alt="Film halation" data-zoom="media/macros/macro_halation.jpg" data-caption="${en ? "1:1 Native Crop — subtle warm red-orange film halation along planetary light edge" : "1:1 原像素：行星蓝白弧光交界处渗出的暖橘红胶片红晕"}" />
+          <img src="media/macros/macro_halation.webp" alt="Film halation" data-zoom="media/macros/macro_halation.webp" data-caption="${en ? "1:1 Native Crop — subtle warm red-orange film halation along planetary light edge" : "1:1 原像素：行星蓝白弧光交界处渗出的暖橘红胶片红晕"}" />
           <div class="pure-tile-cap">${en ? "5. Highlight Film Halation" : "5. 强光边缘的胶片红晕"}</div>
           <div class="pure-tile-meta">${en ? "Fable 5.2 (1080p) · warm silver-emulsion glow" : "Fable 5.2 (1080p) · Film Halation 呼吸感"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/macros/macro_vu_depth.jpg" alt="VU depth" data-zoom="media/macros/macro_vu_depth.jpg" data-caption="${en ? "1:1 Native Crop — physical micro-shadows cast across a translucent amber VU dial" : "1:1 原像素：背光 VU 表刻度与指针的实体微影景深"}" />
+          <img src="media/macros/macro_vu_depth.webp" alt="VU depth" data-zoom="media/macros/macro_vu_depth.webp" data-caption="${en ? "1:1 Native Crop — physical micro-shadows cast across a translucent amber VU dial" : "1:1 原像素：背光 VU 表刻度与指针的实体微影景深"}" />
           <div class="pure-tile-cap">${en ? "6. Tactile Dial Micro-Shadows" : "6. 实体微影与表盘景深"}</div>
           <div class="pure-tile-meta">${en ? "Sonnet 5.5 (1080p) · tangible desktop instrument" : "Sonnet 5.5 (1080p) · 可触摸的精密静物"}</div>
         </div>
@@ -373,12 +373,12 @@
       </div>
       <div class="grid-2">
         <div class="pure-tile">
-          <img src="media/frames/fable51_bird_plate.jpg" alt="Hand-colored bird plate" data-zoom="media/frames/fable51_bird_plate.jpg" />
+          <img src="media/frames/fable51_bird_plate.webp" alt="Hand-colored bird plate" data-zoom="media/frames/fable51_bird_plate.webp" />
           <div class="pure-tile-cap">${en ? "Hand-Colored Copperplate Bird Study · Fable 5.1" : "手工敷彩铜版鸟谱 · Fable 5.1"}</div>
           <div class="pure-tile-meta">${en ? "Cotton fibers naturally cushion both highlights and shadows" : "棉纸纤维天然柔化最白与最黑两极"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/fable51_geology_map.jpg" alt="Chromolithograph geology" data-zoom="media/frames/fable51_geology_map.jpg" />
+          <img src="media/frames/fable51_geology_map.webp" alt="Chromolithograph geology" data-zoom="media/frames/fable51_geology_map.webp" />
           <div class="pure-tile-cap">${en ? "Chromolithograph Geological Contours · Fable 5.1" : "彩色石版地质等高线 · Fable 5.1"}</div>
           <div class="pure-tile-meta">${en ? "A dozen mineral inks share one quiet rag-paper midtone" : "粉绿赭石十余种色块共享微尘纸底中间调"}</div>
         </div>
@@ -417,14 +417,14 @@
         </div>
       </div>
       <div class="grid-3" style="margin-bottom: 1rem;">
-        <div class="pure-tile"><img src="media/frames/fable5_xray_nautilus.jpg" alt="X-ray nautilus" data-zoom="media/frames/fable5_xray_nautilus.jpg" /><div class="pure-tile-cap">${en ? "X-Ray Nautilus Shell" : "X 光鹦鹉螺"}</div></div>
-        <div class="pure-tile"><img src="media/frames/fable5_xray_fish.jpg" alt="X-ray fish" data-zoom="media/frames/fable5_xray_fish.jpg" /><div class="pure-tile-cap">${en ? "X-Ray Fish Skeleton" : "X 光小鱼骨架"}</div></div>
-        <div class="pure-tile"><img src="media/frames/fable5_xray_gamepad.jpg" alt="X-ray gamepad" data-zoom="media/frames/fable5_xray_gamepad.jpg" /><div class="pure-tile-cap">${en ? "X-Ray Dual-Stick Gamepad" : "X 光双摇杆手柄"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_xray_nautilus.webp" alt="X-ray nautilus" data-zoom="media/frames/fable5_xray_nautilus.webp" /><div class="pure-tile-cap">${en ? "X-Ray Nautilus Shell" : "X 光鹦鹉螺"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_xray_fish.webp" alt="X-ray fish" data-zoom="media/frames/fable5_xray_fish.webp" /><div class="pure-tile-cap">${en ? "X-Ray Fish Skeleton" : "X 光小鱼骨架"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_xray_gamepad.webp" alt="X-ray gamepad" data-zoom="media/frames/fable5_xray_gamepad.webp" /><div class="pure-tile-cap">${en ? "X-Ray Dual-Stick Gamepad" : "X 光双摇杆手柄"}</div></div>
       </div>
       <div class="grid-3">
-        <div class="pure-tile"><img src="media/frames/opus55_crayon.jpg" alt="Blue crayon" data-zoom="media/frames/opus55_crayon.jpg" /><div class="pure-tile-cap">${en ? "Blue Crayon Scribble" : "蓝色蜡笔随手涂鸦"}</div></div>
-        <div class="pure-tile"><img src="media/frames/opus55_matisse.jpg" alt="Paper cutouts" data-zoom="media/frames/opus55_matisse.jpg" /><div class="pure-tile-cap">${en ? "Matisse-Style Paper Cutout" : "手工彩色剪纸"}</div></div>
-        <div class="pure-tile"><img src="media/frames/opus55_pen_doodle.jpg" alt="Pen scribble" data-zoom="media/frames/opus55_pen_doodle.jpg" /><div class="pure-tile-cap">${en ? "Spontaneous Pen Sketch" : "草稿纸钢笔即兴乱线"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_crayon.webp" alt="Blue crayon" data-zoom="media/frames/opus55_crayon.webp" /><div class="pure-tile-cap">${en ? "Blue Crayon Scribble" : "蓝色蜡笔随手涂鸦"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_matisse.webp" alt="Paper cutouts" data-zoom="media/frames/opus55_matisse.webp" /><div class="pure-tile-cap">${en ? "Matisse-Style Paper Cutout" : "手工彩色剪纸"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_pen_doodle.webp" alt="Pen scribble" data-zoom="media/frames/opus55_pen_doodle.webp" /><div class="pure-tile-cap">${en ? "Spontaneous Pen Sketch" : "草稿纸钢笔即兴乱线"}</div></div>
       </div>
     `,
 
@@ -437,22 +437,22 @@
       </div>
       <div class="grid-4">
         <div class="pure-tile">
-          <img src="media/frames/fable5_woodblock_cn.jpg" alt="Woodblock book" data-zoom="media/frames/fable5_woodblock_cn.jpg" />
+          <img src="media/frames/fable5_woodblock_cn.webp" alt="Woodblock book" data-zoom="media/frames/fable5_woodblock_cn.webp" />
           <div class="pure-tile-cap">${en ? "I · Classical Humanities & Craft" : "一 · 古典人文与手工器物"}</div>
           <div class="pure-tile-meta">${en ? "Woodblock pages, Greek pottery, stitched leather, zoetrope" : "明清线装刻本、古希腊红陶、缝线皮革与走马灯"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/opus55_plant_stem.jpg" alt="Plant stem" data-zoom="media/frames/opus55_plant_stem.jpg" />
+          <img src="media/frames/opus55_plant_stem.webp" alt="Plant stem" data-zoom="media/frames/opus55_plant_stem.webp" />
           <div class="pure-tile-cap">${en ? "II · Natural History & Micro-Life" : "二 · 自然博物与微观生命"}</div>
           <div class="pure-tile-meta">${en ? "Ornithology plates, vascular cross-sections, diatoms, inchworm" : "铜版花鸟蝶谱、维管束切片、硅藻与绿色尺蠖"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/sonnet55_tachometer.jpg" alt="Tachometer" data-zoom="media/frames/sonnet55_tachometer.jpg" />
+          <img src="media/frames/sonnet55_tachometer.webp" alt="Tachometer" data-zoom="media/frames/sonnet55_tachometer.webp" />
           <div class="pure-tile-cap">${en ? "III · Analog Instruments & Mapping" : "三 · 精密模拟仪器与测绘"}</div>
           <div class="pure-tile-meta">${en ? "Amber VU meters, tachometers, geological maps, PCBs" : "暖琥珀 VU 表、航空转速表、石版等高线与电路板"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/frames/fable52_aurora.jpg" alt="Orbital aurora" data-zoom="media/frames/fable52_aurora.jpg" />
+          <img src="media/frames/fable52_aurora.webp" alt="Orbital aurora" data-zoom="media/frames/fable52_aurora.webp" />
           <div class="pure-tile-cap">${en ? "IV · Macro Geography & Cosmos" : "四 · 宏观地理与宇宙边界"}</div>
           <div class="pure-tile-meta">${en ? "Cupola Earth, solar transit, orbital aurora, lunar craters" : "穹顶舷窗地球、太阳凌日、轨道极光与月球环形山"}</div>
         </div>
@@ -485,22 +485,22 @@
         </div>
       </div>
       <div class="grid-5">
-        <div class="pure-tile"><img src="media/frames/fable5_woodblock_cn.jpg" alt="Woodblock" data-zoom="media/frames/fable5_woodblock_cn.jpg" /><div class="pure-tile-cap">${en ? "15–18C Woodblock" : "15–18C 木刻"}</div></div>
-        <div class="pure-tile"><img src="media/frames/opus55_zoetrope.jpg" alt="Zoetrope" data-zoom="media/frames/opus55_zoetrope.jpg" /><div class="pure-tile-cap">${en ? "1834 Zoetrope" : "1834 走马灯"}</div></div>
-        <div class="pure-tile"><img src="media/frames/fable5_cyanotype_fern.jpg" alt="Cyanotype" data-zoom="media/frames/fable5_cyanotype_fern.jpg" /><div class="pure-tile-cap">${en ? "1843 Cyanotype" : "1843 蓝晒法"}</div></div>
-        <div class="pure-tile"><img src="media/frames/fable51_snowflake.jpg" alt="Snowflake" data-zoom="media/frames/fable51_snowflake.jpg" /><div class="pure-tile-cap">${en ? "1902 Bentley Snow" : "1902 显微雪花"}</div></div>
-        <div class="pure-tile"><img src="media/frames/fable51_pcb_green.jpg" alt="PCB" data-zoom="media/frames/fable51_pcb_green.jpg" /><div class="pure-tile-cap">${en ? "Modern Lithography" : "现代光刻电路"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_woodblock_cn.webp" alt="Woodblock" data-zoom="media/frames/fable5_woodblock_cn.webp" /><div class="pure-tile-cap">${en ? "15–18C Woodblock" : "15–18C 木刻"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_zoetrope.webp" alt="Zoetrope" data-zoom="media/frames/opus55_zoetrope.webp" /><div class="pure-tile-cap">${en ? "1834 Zoetrope" : "1834 走马灯"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_cyanotype_fern.webp" alt="Cyanotype" data-zoom="media/frames/fable5_cyanotype_fern.webp" /><div class="pure-tile-cap">${en ? "1843 Cyanotype" : "1843 蓝晒法"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable51_snowflake.webp" alt="Snowflake" data-zoom="media/frames/fable51_snowflake.webp" /><div class="pure-tile-cap">${en ? "1902 Bentley Snow" : "1902 显微雪花"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable51_pcb_green.webp" alt="PCB" data-zoom="media/frames/fable51_pcb_green.webp" /><div class="pure-tile-cap">${en ? "Modern Lithography" : "现代光刻电路"}</div></div>
       </div>
     `,
 
     vol03_scale: (_D, en) => `
       <div class="exhibit-header"><div><h4 class="exhibit-title">${en ? "An Eight-Order-of-Magnitude Scale Chain (~100,000,000×) in Seconds" : "几秒钟内跨越八个数量级（约一亿倍）的空间尺度链"}</h4></div></div>
       <div class="grid-5">
-        <div class="pure-tile"><img src="media/frames/fable51_diatom.jpg" alt="Diatom" data-zoom="media/frames/fable51_diatom.jpg" /><div class="pure-tile-cap">${en ? "Darkfield Diatom" : "暗场硅藻"}</div><div class="pure-tile-meta">~10⁻⁴ m</div></div>
-        <div class="pure-tile"><img src="media/frames/fable52_inchworm.jpg" alt="Inchworm" data-zoom="media/frames/fable52_inchworm.jpg" /><div class="pure-tile-cap">${en ? "Green Inchworm" : "绿色尺蠖"}</div><div class="pure-tile-meta">~10⁻² m</div></div>
-        <div class="pure-tile"><img src="media/frames/fable5_woodblock_cn.jpg" alt="Woodblock" data-zoom="media/frames/fable5_woodblock_cn.jpg" /><div class="pure-tile-cap">${en ? "Woodblock Page" : "线装刻本"}</div><div class="pure-tile-meta">~2×10⁻¹ m</div></div>
-        <div class="pure-tile"><img src="media/frames/sonnet55_vu_meter.jpg" alt="Gauge" data-zoom="media/frames/sonnet55_vu_meter.jpg" /><div class="pure-tile-cap">${en ? "Analog Gauge" : "模拟仪表"}</div><div class="pure-tile-meta">~10⁰ m</div></div>
-        <div class="pure-tile"><img src="media/frames/fable52_orbital_sunrise.jpg" alt="Earth" data-zoom="media/frames/fable52_orbital_sunrise.jpg" /><div class="pure-tile-cap">${en ? "Planetary Horizon" : "行星大气弧"}</div><div class="pure-tile-meta">~10⁷ m</div></div>
+        <div class="pure-tile"><img src="media/frames/fable51_diatom.webp" alt="Diatom" data-zoom="media/frames/fable51_diatom.webp" /><div class="pure-tile-cap">${en ? "Darkfield Diatom" : "暗场硅藻"}</div><div class="pure-tile-meta">~10⁻⁴ m</div></div>
+        <div class="pure-tile"><img src="media/frames/fable52_inchworm.webp" alt="Inchworm" data-zoom="media/frames/fable52_inchworm.webp" /><div class="pure-tile-cap">${en ? "Green Inchworm" : "绿色尺蠖"}</div><div class="pure-tile-meta">~10⁻² m</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_woodblock_cn.webp" alt="Woodblock" data-zoom="media/frames/fable5_woodblock_cn.webp" /><div class="pure-tile-cap">${en ? "Woodblock Page" : "线装刻本"}</div><div class="pure-tile-meta">~2×10⁻¹ m</div></div>
+        <div class="pure-tile"><img src="media/frames/sonnet55_vu_meter.webp" alt="Gauge" data-zoom="media/frames/sonnet55_vu_meter.webp" /><div class="pure-tile-cap">${en ? "Analog Gauge" : "模拟仪表"}</div><div class="pure-tile-meta">~10⁰ m</div></div>
+        <div class="pure-tile"><img src="media/frames/fable52_orbital_sunrise.webp" alt="Earth" data-zoom="media/frames/fable52_orbital_sunrise.webp" /><div class="pure-tile-cap">${en ? "Planetary Horizon" : "行星大气弧"}</div><div class="pure-tile-meta">~10⁷ m</div></div>
       </div>
     `,
 
@@ -508,20 +508,20 @@
     vol04_hardcuts: (_D, en) => {
       const pairs = en
         ? [
-            ["1. Texture & Hue Slope Inheritance", "Diagonal leaf veins → green geological contours", "media/frames/fable51_green_leaf.jpg", "media/frames/fable51_geology_map.jpg"],
-            ["2. 2D Topological Isomorphism", "Branching river delta → PCB copper routing", "media/frames/fable51_river_map.jpg", "media/frames/fable51_pcb_purple.jpg"],
-            ["3. Radial Symmetry Slide", "Darkfield snowflake → classical celestial chart", "media/frames/fable51_snowflake.jpg", "media/frames/fable51_astrolabe.jpg"],
-            ["4. Arc & Craftsmanship Counterpoint", "Greek meander rim → hand-stitched leather curve", "media/frames/opus55_pottery.jpg", "media/frames/opus55_leather.jpg"],
-            ["5. Locked-Anchor Polarity Pulse", "Optical interference → white lace on black", "media/frames/opus55_interference.jpg", "media/frames/opus55_white_lace.jpg"],
-            ["6. Cross-Scale Motion Metaphor", "Dune travelers → green inchworm on branch", "media/frames/fable52_dune_pair.jpg", "media/frames/fable52_inchworm.jpg"],
+            ["1. Texture & Hue Slope Inheritance", "Diagonal leaf veins → green geological contours", "media/frames/fable51_green_leaf.webp", "media/frames/fable51_geology_map.webp"],
+            ["2. 2D Topological Isomorphism", "Branching river delta → PCB copper routing", "media/frames/fable51_river_map.webp", "media/frames/fable51_pcb_purple.webp"],
+            ["3. Radial Symmetry Slide", "Darkfield snowflake → classical celestial chart", "media/frames/fable51_snowflake.webp", "media/frames/fable51_astrolabe.webp"],
+            ["4. Arc & Craftsmanship Counterpoint", "Greek meander rim → hand-stitched leather curve", "media/frames/opus55_pottery.webp", "media/frames/opus55_leather.webp"],
+            ["5. Locked-Anchor Polarity Pulse", "Optical interference → white lace on black", "media/frames/opus55_interference.webp", "media/frames/opus55_white_lace.webp"],
+            ["6. Cross-Scale Motion Metaphor", "Dune travelers → green inchworm on branch", "media/frames/fable52_dune_pair.webp", "media/frames/fable52_inchworm.webp"],
           ]
         : [
-            ["1. 纹理与色相斜率继承", "绿叶斜脉 → 粉绿地质等高线", "media/frames/fable51_green_leaf.jpg", "media/frames/fable51_geology_map.jpg"],
-            ["2. 平面拓扑结构同构", "地形分叉水系 → 集成电路走线", "media/frames/fable51_river_map.jpg", "media/frames/fable51_pcb_purple.jpg"],
-            ["3. 中心放射滑梯", "暗场六角雪花 → 古典天体星图", "media/frames/fable51_snowflake.jpg", "media/frames/fable51_astrolabe.jpg"],
-            ["4. 弧线与手工肌理对位", "古希腊陶罐回纹 → 红线手缝皮革", "media/frames/opus55_pottery.jpg", "media/frames/opus55_leather.jpg"],
-            ["5. 锚点锁死下的极性脉冲", "霓虹黄紫干涉 → 黑底白蕾丝", "media/frames/opus55_interference.jpg", "media/frames/opus55_white_lace.jpg"],
-            ["6. 跨尺度动作隐喻", "沙丘双人远行 → 枝干尺蠖量地", "media/frames/fable52_dune_pair.jpg", "media/frames/fable52_inchworm.jpg"],
+            ["1. 纹理与色相斜率继承", "绿叶斜脉 → 粉绿地质等高线", "media/frames/fable51_green_leaf.webp", "media/frames/fable51_geology_map.webp"],
+            ["2. 平面拓扑结构同构", "地形分叉水系 → 集成电路走线", "media/frames/fable51_river_map.webp", "media/frames/fable51_pcb_purple.webp"],
+            ["3. 中心放射滑梯", "暗场六角雪花 → 古典天体星图", "media/frames/fable51_snowflake.webp", "media/frames/fable51_astrolabe.webp"],
+            ["4. 弧线与手工肌理对位", "古希腊陶罐回纹 → 红线手缝皮革", "media/frames/opus55_pottery.webp", "media/frames/opus55_leather.webp"],
+            ["5. 锚点锁死下的极性脉冲", "霓虹黄紫干涉 → 黑底白蕾丝", "media/frames/opus55_interference.webp", "media/frames/opus55_white_lace.webp"],
+            ["6. 跨尺度动作隐喻", "沙丘双人远行 → 枝干尺蠖量地", "media/frames/fable52_dune_pair.webp", "media/frames/fable52_inchworm.webp"],
           ];
       return `
         <div class="exhibit-header">
@@ -595,7 +595,7 @@
           <p class="exhibit-sub">${en ? "Scan across the rows: despite radical jumps in subject matter, the central horizon arc and polarity pulses read as a single musical phrase." : "横向扫视整条序列，即便题材剧烈跳跃，中部弧线与明暗脉冲仍形成连贯乐句（点击可 1:1 细看）。"}</p>
         </div>
       </div>
-      <img src="media/strips/opus55_wall.jpg" alt="Opus 5.5 28-shot contact wall" style="width:100%;border-radius:4px;cursor:zoom-in;" data-zoom="media/strips/opus55_wall.jpg" data-caption="${en ? "Opus 5.5 — clean 7×4 contact wall" : "Opus 5.5 · 28 镜等距纯净接触印相墙"}" />
+      <img src="media/strips/opus55_wall.webp" alt="Opus 5.5 28-shot contact wall" style="width:100%;border-radius:4px;cursor:zoom-in;" data-zoom="media/strips/opus55_wall.webp" data-caption="${en ? "Opus 5.5 — clean 7×4 contact wall" : "Opus 5.5 · 28 镜等距纯净接触印相墙"}" />
     `,
 
     vol04_murch: (_D, en) => `
@@ -625,11 +625,11 @@
       </div>
       <div class="grid-2">
         <div class="pure-tile">
-          <img src="media/strips/fable51_wall.jpg" alt="Fable 5.1 wall" data-zoom="media/strips/fable51_wall.jpg" />
+          <img src="media/strips/fable51_wall.webp" alt="Fable 5.1 wall" data-zoom="media/strips/fable51_wall.webp" />
           <div class="pure-tile-cap">${en ? "Oculus Metamorphosis & Naked Sky · Fable 5.1" : "目镜身份蜕变与裸眼释出 · Fable 5.1"}</div>
         </div>
         <div class="pure-tile">
-          <img src="media/strips/fable5_wall.jpg" alt="Fable 5 wall" data-zoom="media/strips/fable5_wall.jpg" />
+          <img src="media/strips/fable5_wall.webp" alt="Fable 5 wall" data-zoom="media/strips/fable5_wall.webp" />
           <div class="pure-tile-cap">${en ? "Numeral Totem & Living Specimen · Fable 5" : "数字图腾与标本活过来 · Fable 5"}</div>
         </div>
       </div>
@@ -649,17 +649,17 @@
         </div>
         <div class="loop-grid">
           <div>
-            <video id="loopVideo" class="loop-video" src="media/videos/${f0.key}.mp4" poster="media/posters/${f0.key}.jpg" autoplay loop muted playsinline preload="metadata"></video>
+            <video id="loopVideo" class="loop-video" src="media/videos/${f0.key}.mp4" poster="media/posters/${f0.key}.webp" autoplay loop muted playsinline preload="metadata"></video>
             <div class="pure-tile-meta" id="loopInfo" style="margin-top: 0.65rem;">${f0.loop_type} · ${en ? "Seam MAE" : "跨缝帧差 MAE"} = ${f0.mae}</div>
           </div>
           <div>
             <div class="seam-pair">
               <div class="pure-tile">
-                <img id="loopLastImg" src="media/frames/${f0.key}_last.jpg" alt="Last frame" />
+                <img id="loopLastImg" src="media/frames/${f0.key}_last.webp" alt="Last frame" />
                 <div class="pure-tile-cap">${en ? "Closing Frame" : "末尾归位帧"}</div>
               </div>
               <div class="pure-tile">
-                <img id="loopFirstImg" src="media/frames/${f0.key}_first.jpg" alt="First frame" />
+                <img id="loopFirstImg" src="media/frames/${f0.key}_first.webp" alt="First frame" />
                 <div class="pure-tile-cap">${en ? "Next Cycle 0.00s" : "下一轮 0.00s 首帧"}</div>
               </div>
             </div>
@@ -707,7 +707,7 @@
           .map(
             (f) => `
             <div class="sound-row" data-sound-row="${f.key}" data-lang="${en ? "en" : "zh"}">
-              <video class="sound-thumb-video" src="media/videos/${f.key}.mp4" poster="media/posters/${f.key}.jpg" loop muted playsinline preload="none"></video>
+              <video class="sound-thumb-video" src="media/videos/${f.key}.mp4" poster="media/posters/${f.key}.webp" loop muted playsinline preload="none"></video>
               <div>
                 <div class="pure-tile-cap" style="margin:0 0 0.25rem;">${f.name} · <span class="pure-tile-meta" style="display:inline;">${en ? `Harmonic/Percussive ${f.harmonic} · Sync ${f.sync}` : `谐波/打击乐 ${f.harmonic} · 音画同步 ${f.sync}`}</span></div>
                 <p style="font-family:var(--font-serif);font-size:0.92rem;line-height:1.65;color:var(--ink-3);margin:0;">${f.sound_desc}</p>
@@ -782,11 +782,11 @@
         </div>
       </div>
       <div class="grid-5">
-        <div class="pure-tile"><img src="media/frames/opus55_endcard.jpg" alt="Opus 5.5 endcard" data-zoom="media/frames/opus55_endcard.jpg" /><div class="pure-tile-cap">Opus 5.5</div></div>
-        <div class="pure-tile"><img src="media/frames/sonnet55_endcard.jpg" alt="Sonnet 5.5 endcard" data-zoom="media/frames/sonnet55_endcard.jpg" /><div class="pure-tile-cap">Sonnet 5.5</div></div>
-        <div class="pure-tile"><img src="media/frames/fable52_endcard.jpg" alt="Fable 5.2 endcard" data-zoom="media/frames/fable52_endcard.jpg" /><div class="pure-tile-cap">Fable 5.2</div></div>
-        <div class="pure-tile"><img src="media/frames/fable5_terracotta_end.jpg" alt="Fable 5 terracotta" data-zoom="media/frames/fable5_terracotta_end.jpg" /><div class="pure-tile-cap">${en ? "Fable 5 Linen" : "Fable 5 陶土"}</div></div>
-        <div class="pure-tile"><img src="media/frames/fable5_graph_claude.jpg" alt="Fable 5 graph" data-zoom="media/frames/fable5_graph_claude.jpg" /><div class="pure-tile-cap">${en ? "Fable 5 Paper" : "Fable 5 稿纸"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_endcard.webp" alt="Opus 5.5 endcard" data-zoom="media/frames/opus55_endcard.webp" /><div class="pure-tile-cap">Opus 5.5</div></div>
+        <div class="pure-tile"><img src="media/frames/sonnet55_endcard.webp" alt="Sonnet 5.5 endcard" data-zoom="media/frames/sonnet55_endcard.webp" /><div class="pure-tile-cap">Sonnet 5.5</div></div>
+        <div class="pure-tile"><img src="media/frames/fable52_endcard.webp" alt="Fable 5.2 endcard" data-zoom="media/frames/fable52_endcard.webp" /><div class="pure-tile-cap">Fable 5.2</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_terracotta_end.webp" alt="Fable 5 terracotta" data-zoom="media/frames/fable5_terracotta_end.webp" /><div class="pure-tile-cap">${en ? "Fable 5 Linen" : "Fable 5 陶土"}</div></div>
+        <div class="pure-tile"><img src="media/frames/fable5_graph_claude.webp" alt="Fable 5 graph" data-zoom="media/frames/fable5_graph_claude.webp" /><div class="pure-tile-cap">${en ? "Fable 5 Paper" : "Fable 5 稿纸"}</div></div>
       </div>
     `,
 
@@ -798,9 +798,9 @@
         </div>
       </div>
       <div class="grid-3">
-        <div class="pure-tile"><img src="media/frames/opus55_theres_arc.jpg" alt="There's" data-zoom="media/frames/opus55_theres_arc.jpg" /><div class="pure-tile-cap">${en ? "There's (5 shots)" : "There's（5 镜起势）"}</div><div class="pure-tile-meta">${en ? "Rests on dawn atmosphere" : "贴合晨昏弧线"}</div></div>
-        <div class="pure-tile"><img src="media/frames/opus55_white_lace.jpg" alt="more to" data-zoom="media/frames/opus55_white_lace.jpg" /><div class="pure-tile-cap">${en ? "more to (5 shots)" : "more to（5 镜递进）"}</div><div class="pure-tile-meta">${en ? "Follows lace embroidery edge" : "贴合蕾丝织体边缘"}</div></div>
-        <div class="pure-tile"><img src="media/frames/opus55_plant_stem.jpg" alt="discover" data-zoom="media/frames/opus55_plant_stem.jpg" /><div class="pure-tile-cap">${en ? "discover (13 shots)" : "discover（13 镜爆发）"}</div><div class="pure-tile-meta">${en ? "Surges over vascular ridge" : "贴合维管束弧脊"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_theres_arc.webp" alt="There's" data-zoom="media/frames/opus55_theres_arc.webp" /><div class="pure-tile-cap">${en ? "There's (5 shots)" : "There's（5 镜起势）"}</div><div class="pure-tile-meta">${en ? "Rests on dawn atmosphere" : "贴合晨昏弧线"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_white_lace.webp" alt="more to" data-zoom="media/frames/opus55_white_lace.webp" /><div class="pure-tile-cap">${en ? "more to (5 shots)" : "more to（5 镜递进）"}</div><div class="pure-tile-meta">${en ? "Follows lace embroidery edge" : "贴合蕾丝织体边缘"}</div></div>
+        <div class="pure-tile"><img src="media/frames/opus55_plant_stem.webp" alt="discover" data-zoom="media/frames/opus55_plant_stem.webp" /><div class="pure-tile-cap">${en ? "discover (13 shots)" : "discover（13 镜爆发）"}</div><div class="pure-tile-meta">${en ? "Surges over vascular ridge" : "贴合维管束弧脊"}</div></div>
       </div>
     `,
 
@@ -868,10 +868,10 @@
         </div>
       </div>
       <div class="grid-4">
-        <div class="pure-tile"><img src="media/frames/sonnet55_charcoal_hand.jpg" alt="Charcoal hand" data-zoom="media/frames/sonnet55_charcoal_hand.jpg" /><div class="pure-tile-cap">${en ? "Hand Sketching with Charcoal" : "握炭笔起稿的双手"}</div><div class="pure-tile-meta">Sonnet 5.5</div></div>
-        <div class="pure-tile"><img src="media/frames/sonnet55_compass_hand.jpg" alt="Compass hand" data-zoom="media/frames/sonnet55_compass_hand.jpg" /><div class="pure-tile-cap">${en ? "Hand Setting Metal Compass" : "校准金属圆规的手"}</div><div class="pure-tile-meta">Sonnet 5.5</div></div>
-        <div class="pure-tile"><img src="media/frames/fable52_lone_walker.jpg" alt="Lone walker" data-zoom="media/frames/fable52_lone_walker.jpg" /><div class="pure-tile-cap">${en ? "Lone Horizon Traveler" : "蓝色弧面孤身行者"}</div><div class="pure-tile-meta">Fable 5.2</div></div>
-        <div class="pure-tile"><img src="media/frames/fable52_dune_pair.jpg" alt="Dune pair" data-zoom="media/frames/fable52_dune_pair.jpg" /><div class="pure-tile-cap">${en ? "Distant Walkers on Dune" : "沙丘脊线双人远影"}</div><div class="pure-tile-meta">Fable 5.2</div></div>
+        <div class="pure-tile"><img src="media/frames/sonnet55_charcoal_hand.webp" alt="Charcoal hand" data-zoom="media/frames/sonnet55_charcoal_hand.webp" /><div class="pure-tile-cap">${en ? "Hand Sketching with Charcoal" : "握炭笔起稿的双手"}</div><div class="pure-tile-meta">Sonnet 5.5</div></div>
+        <div class="pure-tile"><img src="media/frames/sonnet55_compass_hand.webp" alt="Compass hand" data-zoom="media/frames/sonnet55_compass_hand.webp" /><div class="pure-tile-cap">${en ? "Hand Setting Metal Compass" : "校准金属圆规的手"}</div><div class="pure-tile-meta">Sonnet 5.5</div></div>
+        <div class="pure-tile"><img src="media/frames/fable52_lone_walker.webp" alt="Lone walker" data-zoom="media/frames/fable52_lone_walker.webp" /><div class="pure-tile-cap">${en ? "Lone Horizon Traveler" : "蓝色弧面孤身行者"}</div><div class="pure-tile-meta">Fable 5.2</div></div>
+        <div class="pure-tile"><img src="media/frames/fable52_dune_pair.webp" alt="Dune pair" data-zoom="media/frames/fable52_dune_pair.webp" /><div class="pure-tile-cap">${en ? "Distant Walkers on Dune" : "沙丘脊线双人远影"}</div><div class="pure-tile-meta">Fable 5.2</div></div>
       </div>
     `,
   };
@@ -917,11 +917,11 @@
           if (!f) return;
           loopTabs.forEach((b) => b.classList.toggle("active", b === btn));
           lv.src = `media/videos/${f.key}.mp4`;
-          lv.poster = `media/posters/${f.key}.jpg`;
+          lv.poster = `media/posters/${f.key}.webp`;
           lv.play().catch(() => {});
           li.textContent = `${f.loop_type} · ${en ? "Seam MAE" : "跨缝帧差 MAE"} = ${f.mae}`;
-          lLast.src = `media/frames/${f.key}_last.jpg`;
-          lFirst.src = `media/frames/${f.key}_first.jpg`;
+          lLast.src = `media/frames/${f.key}_last.webp`;
+          lFirst.src = `media/frames/${f.key}_first.webp`;
         });
       });
     }

@@ -8,15 +8,22 @@
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Visual Aesthetics of Claude" />
   <meta property="og:description" content="An eight-volume visual and acoustic anatomy of five launch films — native SVG charts, 1:1 pixel macros, re-composed contact sheets, and looping master films." />
-  <meta property="og:image" content="media/strips/opus55_wall.jpg" />
+  <meta property="og:image" content="media/strips/opus55_wall.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#FAF9F5" />
 
+  <!-- Instant Hero Paint Preload -->
+  <link rel="preload" as="image" href="media/posters/opus55.webp" fetchpriority="high" />
+
+  <!-- Zero-Render-Blocking Latin Editorial Fonts (CJK fonts lazy-loaded ONLY when switching to Chinese) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+  </noscript>
 
-  <link rel="stylesheet" href="styles/monograph.css" />
+  <link rel="stylesheet" href="styles/monograph.css?v=4" />
 </head>
 <body>
   <div class="progress-rail" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
@@ -67,9 +74,9 @@
     </div>
   </div>
 
-  <script src="data/monograph_v2.js"></script>
-  <script src="data/monograph_en.js"></script>
-  <script src="scripts/exhibits.js"></script>
-  <script src="scripts/app.js"></script>
+  <!-- Load ONLY Default English Bundle Upfront; Chinese Bundle Lazy-Loads On Demand -->
+  <script defer src="data/monograph_en.js?v=4"></script>
+  <script defer src="scripts/exhibits.js?v=4"></script>
+  <script defer src="scripts/app.js?v=4"></script>
 </body>
 </html>

@@ -6,8 +6,30 @@
 (function () {
   "use strict";
 
-  const DATA_ZH = window.RESEARCH_DATA;
-  if (!DATA_ZH) return;
+  let zhLoadingPromise = null;
+  let cjkFontsLoaded = false;
+
+  function ensureChineseResources() {
+    if (!cjkFontsLoaded) {
+      cjkFontsLoaded = true;
+      const link = document.createElement("link");
+      link.rel = "stylesheet";
+      link.href = "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;500;600&display=swap";
+      link.media = "print";
+      link.onload = function () { this.media = "all"; };
+      document.head.appendChild(link);
+    }
+    if (window.RESEARCH_DATA) return Promise.resolve(window.RESEARCH_DATA);
+    if (zhLoadingPromise) return zhLoadingPromise;
+    zhLoadingPromise = new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = "data/monograph_v2.js?v=4";
+      s.onload = () => resolve(window.RESEARCH_DATA);
+      s.onerror = reject;
+      document.head.appendChild(s);
+    });
+    return zhLoadingPromise;
+  }
 
   const UI = {
     zh: {
@@ -114,12 +136,39 @@
   const footerVolLinks = document.getElementById("footerVolLinks");
 
   let tocObserver = null;
+  let videoObserver = null;
   let currentLang = "en";
   let currentRoute = "home";
 
   function getData() {
-    if (currentLang === "zh") return DATA_ZH;
-    return window.RESEARCH_DATA_EN || DATA_ZH;
+    if (currentLang === "zh" && window.RESEARCH_DATA) return window.RESEARCH_DATA;
+    return window.RESEARCH_DATA_EN || window.RESEARCH_DATA;
+  }
+
+  function observeVideos(root) {
+    if (videoObserver) videoObserver.disconnect();
+    const vids = Array.from(root.querySelectorAll("video[autoplay]"));
+    if (!vids.length || !("IntersectionObserver" in window)) return;
+    videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          const v = e.target;
+          if (e.isIntersecting) {
+            if (v.dataset.userPaused !== "1") v.play().catch(() => {});
+          } else {
+            if (!v.paused) v.pause();
+          }
+        });
+      },
+      { threshold: 0.08 }
+    );
+    vids.forEach((v) => videoObserver.observe(v));
+  }
+
+  function optimizeImages(root) {
+    root.querySelectorAll("img").forEach((img) => {
+      if (!img.hasAttribute("decoding")) img.setAttribute("decoding", "async");
+    });
   }
 
   function makeHash(routeName, lang = currentLang) {
@@ -261,7 +310,7 @@
 
         <div class="hero-screening-stage">
           <div class="hero-video-wrap">
-            <video id="heroVideo" src="media/videos/${f0.key}.mp4" poster="media/posters/${f0.key}.jpg" autoplay loop muted playsinline preload="metadata"></video>
+            <video id="heroVideo" src="media/videos/${f0.key}.mp4" poster="media/posters/${f0.key}.webp" autoplay loop muted playsinline preload="metadata"></video>
           </div>
           <div class="hero-screening-bar">
             <div class="film-tabs" id="heroFilmTabs">
@@ -342,7 +391,7 @@
             ${D.films.map((f, i) => `<button type="button" class="film-tab ${i === 0 ? "active" : ""}" data-wall="${f.key}">${f.name}</button>`).join("")}
           </div>
           <div class="contact-wall-stage">
-            <img id="wallImg" class="contact-wall-img" src="media/strips/${f0.key}_wall.jpg" alt="${f0.wall_caption}" data-zoom="media/strips/${f0.key}_wall.jpg" data-caption="${f0.wall_caption}" />
+            <img id="wallImg" class="contact-wall-img" src="media/strips/${f0.key}_wall.webp" alt="${f0.wall_caption}" data-zoom="media/strips/${f0.key}_wall.webp" data-caption="${f0.wall_caption}" />
             <div class="contact-wall-bar">
               <span id="wallCaption">${f0.wall_caption}</span>
               <button type="button" class="text-btn" id="openRawSheetBtn">${t.openRawSheet}</button>
@@ -364,7 +413,7 @@
         document.querySelectorAll("#heroFilmTabs .film-tab").forEach((b) => b.classList.toggle("active", b === btn));
         const wasMuted = heroVideo.muted;
         heroVideo.src = `media/videos/${f.key}.mp4`;
-        heroVideo.poster = `media/posters/${f.key}.jpg`;
+        heroVideo.poster = `media/posters/${f.key}.webp`;
         heroVideo.muted = wasMuted;
         heroVideo.play().catch(() => {});
         heroSpec.textContent = `${f.spec} · ${f.shots}`;
@@ -379,9 +428,11 @@
     });
     heroPlayBtn.addEventListener("click", () => {
       if (heroVideo.paused) {
+        heroVideo.dataset.userPaused = "0";
         heroVideo.play().catch(() => {});
         heroPlayBtn.textContent = t.pause;
       } else {
+        heroVideo.dataset.userPaused = "1";
         heroVideo.pause();
         heroPlayBtn.textContent = t.play;
       }
@@ -398,9 +449,9 @@
         if (!f) return;
         currentWallFilm = f;
         document.querySelectorAll("#wallTabs .film-tab").forEach((b) => b.classList.toggle("active", b === btn));
-        wallImg.src = `media/strips/${f.key}_wall.jpg`;
+        wallImg.src = `media/strips/${f.key}_wall.webp`;
         wallImg.alt = f.wall_caption;
-        wallImg.dataset.zoom = `media/strips/${f.key}_wall.jpg`;
+        wallImg.dataset.zoom = `media/strips/${f.key}_wall.webp`;
         wallImg.dataset.caption = f.wall_caption;
         wallCap.textContent = f.wall_caption;
       });
@@ -411,6 +462,8 @@
     });
 
     bindZoomables(stage);
+    optimizeImages(stage);
+    observeVideos(stage);
   }
 
   /* --- Render Contacts Page --- */
@@ -435,7 +488,7 @@
                 </div>
                 <button type="button" class="text-btn raw-sheet-btn" data-src="${f.raw_sheet}" data-cap="${t.rawSheetCap(f)}">${t.openRawSheet}</button>
               </div>
-              <img src="media/strips/${f.key}_wall.jpg" alt="${f.wall_caption}" class="contact-wall-img" data-zoom="media/strips/${f.key}_wall.jpg" data-caption="${f.wall_caption}" />
+              <img src="media/strips/${f.key}_wall.webp" alt="${f.wall_caption}" class="contact-wall-img" data-zoom="media/strips/${f.key}_wall.webp" data-caption="${f.wall_caption}" />
             </div>`
           )
           .join("")}
@@ -445,6 +498,8 @@
       b.addEventListener("click", () => openLightbox(b.dataset.src, b.dataset.cap));
     });
     bindZoomables(stage);
+    optimizeImages(stage);
+    observeVideos(stage);
   }
 
   /* --- Render Volume Spread --- */
@@ -517,6 +572,8 @@
       window.mountResearchExhibits(stage, D, currentLang);
     }
     bindZoomables(stage);
+    optimizeImages(stage);
+    observeVideos(stage);
     setupTocScrollSpy();
   }
 
@@ -554,7 +611,7 @@
     }
   });
 
-  function route() {
+  async function route() {
     closeDrawer();
     let raw = (window.location.hash || "").slice(1);
     if (raw.startsWith("zh/")) {
@@ -573,6 +630,12 @@
       currentLang = "en";
     }
     currentRoute = raw;
+
+    if (currentLang === "zh" && !window.RESEARCH_DATA) {
+      await ensureChineseResources();
+    } else if (currentLang === "zh") {
+      ensureChineseResources();
+    }
 
     syncChrome(currentRoute);
     const D = getData();
