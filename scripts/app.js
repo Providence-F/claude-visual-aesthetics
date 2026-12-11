@@ -114,16 +114,16 @@
   const footerVolLinks = document.getElementById("footerVolLinks");
 
   let tocObserver = null;
-  let currentLang = "zh";
+  let currentLang = "en";
   let currentRoute = "home";
 
   function getData() {
-    if (currentLang === "en" && window.RESEARCH_DATA_EN) return window.RESEARCH_DATA_EN;
-    return DATA_ZH;
+    if (currentLang === "zh") return DATA_ZH;
+    return window.RESEARCH_DATA_EN || DATA_ZH;
   }
 
   function makeHash(routeName, lang = currentLang) {
-    return lang === "en" ? `#en/${routeName}` : `#${routeName}`;
+    return lang === "zh" ? `#zh/${routeName}` : `#${routeName}`;
   }
 
   /* --- Theme Toggle --- */
@@ -181,8 +181,7 @@
   }
 
   langToggleBtn.addEventListener("click", () => {
-    const nextLang = currentLang === "zh" ? "en" : "zh";
-    localStorage.setItem("claude_research_lang", nextLang);
+    const nextLang = currentLang === "en" ? "zh" : "en";
     window.location.hash = makeHash(currentRoute, nextLang);
   });
 
@@ -506,14 +505,13 @@
     `;
 
     // Rewrite internal volume links to stay in active language
-    if (currentLang === "en") {
-      stage.querySelectorAll("a.inline-ref").forEach((a) => {
-        const href = a.getAttribute("href");
-        if (href && href.startsWith("#") && !href.startsWith("#en/")) {
-          a.setAttribute("href", "#en/" + href.slice(1));
-        }
-      });
-    }
+    stage.querySelectorAll("a.inline-ref").forEach((a) => {
+      const href = a.getAttribute("href");
+      if (href && href.startsWith("#")) {
+        const cleanSlug = href.replace(/^#(en|zh)\//, "").replace(/^#/, "");
+        a.setAttribute("href", makeHash(cleanSlug, currentLang));
+      }
+    });
 
     if (window.mountResearchExhibits) {
       window.mountResearchExhibits(stage, D, currentLang);
@@ -559,17 +557,20 @@
   function route() {
     closeDrawer();
     let raw = (window.location.hash || "").slice(1);
-    if (raw.startsWith("en/")) {
+    if (raw.startsWith("zh/")) {
+      currentLang = "zh";
+      raw = raw.slice(3) || "home";
+    } else if (raw === "zh") {
+      currentLang = "zh";
+      raw = "home";
+    } else if (raw.startsWith("en/")) {
       currentLang = "en";
       raw = raw.slice(3) || "home";
-    } else if (raw === "en") {
+    } else if (raw === "en" || raw === "") {
       currentLang = "en";
       raw = "home";
-    } else if (raw === "") {
-      currentLang = localStorage.getItem("claude_research_lang") === "en" ? "en" : "zh";
-      raw = "home";
     } else {
-      currentLang = "zh";
+      currentLang = "en";
     }
     currentRoute = raw;
 

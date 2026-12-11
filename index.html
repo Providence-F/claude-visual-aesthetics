@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-theme="light">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Claude 影像美学研究</title>
-  <meta name="description" content="五支模型发布片的视觉与声音结构拆解：覆盖几何动力学、色彩光学、博物馆学、硬切蒙太奇、无缝循环、有机声景、排版谱系与人文哲学。" />
+  <title>Visual Aesthetics of Claude</title>
+  <meta name="description" content="An eight-volume empirical monograph analyzing the geometry, color optics, museology, hard-cut editing, seamless loops, organic soundscapes, typography, and philosophy of five Claude launch films." />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Claude 影像美学研究" />
-  <meta property="og:description" content="五支模型发布片的视觉与声音结构拆解 · 原生矢量数据图、纯净原帧微距与可交互实证专论" />
+  <meta property="og:title" content="Visual Aesthetics of Claude" />
+  <meta property="og:description" content="An eight-volume visual and acoustic anatomy of five launch films — native SVG charts, 1:1 pixel macros, re-composed contact sheets, and looping master films." />
   <meta property="og:image" content="media/strips/opus55_wall.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#FAF9F5" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,16 +21,16 @@
 <body>
   <div class="progress-rail" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
 
-  <!-- Whisper-Quiet Anthropic Research Masthead (zero toolbar clutter) -->
+  <!-- Whisper-Quiet Anthropic Research Masthead -->
   <header class="masthead">
     <div class="masthead-inner">
-      <a href="#home" class="masthead-title" id="mastheadTitle">Claude 影像美学研究</a>
-      <nav class="masthead-nav" aria-label="主导航">
-        <a href="#home" class="nav-link" data-nav="home" id="navHome">总览</a>
-        <button type="button" class="nav-link" id="indexToggleBtn" aria-expanded="false" aria-controls="indexDrawer">目录</button>
-        <a href="#contacts" class="nav-link" data-nav="contacts" id="navContacts">接触印相</a>
-        <button type="button" class="nav-link" id="langToggleBtn" title="Switch Language / 切换中英文">EN</button>
-        <button type="button" class="nav-link" id="themeToggleBtn" title="切换明暗模式 (快捷键 D)">深色</button>
+      <a href="#home" class="masthead-title" id="mastheadTitle">Visual Aesthetics of Claude</a>
+      <nav class="masthead-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link" data-nav="home" id="navHome">Overview</a>
+        <button type="button" class="nav-link" id="indexToggleBtn" aria-expanded="false" aria-controls="indexDrawer">Index</button>
+        <a href="#contacts" class="nav-link" data-nav="contacts" id="navContacts">Contact Sheets</a>
+        <button type="button" class="nav-link" id="langToggleBtn" title="Switch Language / 切换中英文">中文</button>
+        <button type="button" class="nav-link" id="themeToggleBtn" title="Toggle light/dark mode (D)">Dark</button>
       </nav>
     </div>
 
@@ -43,9 +44,9 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-col-main">
-        <div class="footer-title" id="footerTitle">Claude 影像美学研究</div>
+        <div class="footer-title" id="footerTitle">Visual Aesthetics of Claude</div>
         <p class="footer-note" id="footerNote">
-          全部实测数据源自对五支本地原片的逐帧视觉检查、CIE Lab 像素采样、蒙特卡洛音画同步基线对照与音频能量分析。文中所有数据图均以矢量形式原生绘制，视觉样本均取自无字原片帧与 1:1 原画质微距切片。
+          All empirical measurements derive from frame-by-frame inspection of local uncompressed master files, CIE Lab pixel sampling, Monte Carlo audiovisual sync baselines, and harmonic-percussive audio analysis. All charts are rendered natively in vector SVG paired with text-free master frames and 1:1 native-pixel macro crops.
         </p>
       </div>
       <div class="footer-col-links" id="footerVolLinks"></div>
@@ -53,12 +54,12 @@
   </footer>
 
   <!-- Minimal Darkroom 1:1 Lightbox -->
-  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="高清原图检视">
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="High-Resolution Image Inspector">
     <div class="lightbox-bar">
       <span class="lightbox-caption" id="lbCaption"></span>
       <div class="lightbox-actions">
-        <button type="button" class="lb-action" id="lbZoomBtn">1:1 放大</button>
-        <button type="button" class="lb-action" id="lbCloseBtn">关闭</button>
+        <button type="button" class="lb-action" id="lbZoomBtn">Zoom 1:1</button>
+        <button type="button" class="lb-action" id="lbCloseBtn">Close</button>
       </div>
     </div>
     <div class="lightbox-stage" id="lbStage">
